@@ -1,51 +1,52 @@
-# Candidates — The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping
+# Candidates v2 — Wi-Fi excuse (copywriter 25 + eval-frameworks sliced gate)
 
-Skill: copywriter (25 candidates, winners hide in 15-25, clarity over
-cleverness, 5-pass edit, cut 25%) + eval-frameworks (sliced gate per
-judge criterion, winner picked on criteria, not vibes).
-
-Judge criteria in order: (1) router's own voice excuse, one line;
-(2) funniest on first read, sharp twist; (3) concrete router detail;
-(4) quotable spoken line; (5) original, not stock.
-
-1. Sorry, I panicked when 47 devices asked for updates at once and chose the printer. It prints nothing, but loyally.
-2. I didn't drop you; I briefly joined the neighbour's microwave in what it calls a very loud duet.
-3. My blinking light was Morse for 'the fish tank is winning,' but nobody in this house reads.
-4. I quit mid-Zoom because your laptop, phone, watch and fridge all called me 'essential' at the same time.
-5. The 5 GHz band saw the bathroom wall, filed for danger pay, and left me to explain.
-6. I was carrying 31 devices, one doorbell livestream, and your dignity in a meeting. Something had to go.
-7. Sorry — the smart fridge started gossiping with the Roomba, and I refuse to carry that conversation.
-8. I dropped because every device reconnected at once like fans rushing a stage; I am a router, not security.
-9. My antenna pointed at the ceiling fan, got dizzy, and briefly believed the house was spinning. Fair.
-10. I saw the microwave, the baby monitor, and Bluetooth all shouting on 2.4 and chose silence with dignity.
-11. It wasn't a drop; I stepped out while the Christmas lights and I negotiated who gets to blink professionally.
-12. I can handle your 4K movie or the neighbour's password guessing, not both while my light blinks SOS.
-13. Your printer woke up, demanded firmware, and somehow outranked everyone. I don't make the rules; apparently it does.
-14. I left because 18 devices call this 'just checking' and one is a scale reporting back like a tiny informant.
-15. The signal hit the foil-backed insulation, saw itself, and decided this house has enough mirrors.
-16. Sorry, I rebooted emotionally: three bars of hope, one concrete wall, and a microwave solo at lunch.
-17. I didn't lose the connection; I hid it behind the fish tank until the doorbell stopped filming the street in 4K.
-18. My 2.4 GHz band is a crowded bus, my 5 GHz band fears walls, and you picked the bathroom. Respectfully, no.
-19. I dropped you to stop the smart TV, fridge, and toothbrush from forming a union and demanding weekends.
-20. The neighbour changed their network name to 'FBI Surveillance Van 2' and I needed a minute to verify my loyalties.
-21. I was fine until the Roomba mapped me as an obstacle and started circling like it had questions.
-22. Sorry, your call froze because I was buffering the doorbell's live view of absolutely nobody arriving.
-23. I blinked amber, which in router means 'the microwave is doing karaoke on my channel again.'
-24. I carried two game consoles, a work call, and a fridge livestreaming leftovers. I chose the leftovers; they were honest.
-25. It was me or the firmware update at 3 a.m. I picked sleep, and I'd do it again behind this blinking light.
-
-## Sliced gate (eval-frameworks)
-
-Finalists: 6, 14, 22, 24, 3.
-- C1 voice: all pass; 6/24 strongest (router as overloaded carrier).
-- C2 twist: 6 (your dignity as cargo) > 24 (honest leftovers) > 22.
-- C3 concrete: 6 (31 devices + doorbell livestream) > 14 (scale) > 3.
-- C4 quotable: 6's closer "Something had to go." lands spoken; 24 close.
-- C5 original: 6/24 fresh; microwave lines (2,10,16,23) stock-adjacent, cut.
-
-Winner: 6, sharpened in second pass — "one doorbell livestream" became
-"a doorbell livestream of an empty porch" (the useless-stream joke made
-visible) and "in a meeting" became "on that Zoom call" (exact scene).
-
-Final (124 chars): I was carrying 31 devices, a doorbell livestream of an
+v1 (192/4810 r2): I was carrying 31 devices, a doorbell livestream of an
 empty porch, and your dignity on that Zoom call. Something had to go.
+
+Criteria in order: (1) router's own voice excuse, one line; (2) funniest
+first read, sharp twist; (3) concrete router detail; (4) quotable spoken;
+(5) original, not stock (microwave/blinking/weak-signal = stock).
+
+1. I dropped your Zoom to protect the doorbell's 4K stream of an empty porch; it was the only meeting here not pretending to work.
+2. I chose the doorbell over your Zoom call: its 4K stream of an empty porch was still the most productive meeting in this house.
+3. Sorry, I gave your IP address to the fridge. It asked politely; you just scream "reconnect" at 2 a.m.
+4. I dropped you because the neighbour you gave my password to in 2019 brought fourteen friends and a crypto miner.
+5. I froze your Zoom face on purpose: the doorbell was streaming an empty porch in 4K, and frankly it had more movement.
+6. I was buffering three security cameras watching absolutely nobody, and nobody had seniority over your meeting.
+7. I triaged: the baby monitor was screaming, the doorbell was filming nobody, and your boss, frankly, could wait.
+8. I can carry your meeting or the printer's firmware update. The printer asked first, and it never asks for eye contact.
+9. Your laptop said "just one tab" sixty-three times. I believed it sixty-two times. That was my limit.
+10. I dropped the call because 31 devices call me essential and the smart toothbrush just filed for overtime.
+11. Sorry, your phone's lease expired and the fridge paid its rent in data, so I evicted the loudest tenant.
+12. I saved the doorbell, the fish tank camera, and the fridge. Your Zoom face was already frozen; I called it preserved.
+13. I didn't lose your connection; I hid it until the smart TV, fridge, and toothbrush stopped forming a union.
+14. My 5 GHz band fears the bathroom wall, my 2.4 is a crowded bus, and you took the meeting to the shower. No.
+15. I rebooted because every device reconnected at once like fans rushing a stage, and I am a router, not security.
+16. I dropped you to stop the Roomba circling me like it had questions about the password you never changed.
+17. Sorry — the neighbour is still guessing my password, and after 400 tries I felt he had earned a little hope.
+18. I chose the fridge over your Zoom: it only asks for ice, you ask for 47 tabs and constant eye contact.
+19. I was a lifeboat for 31 devices and your dignity on Zoom. I saved the empty porch; it never muted itself to complain.
+20. I dropped because the Christmas lights and I were negotiating who gets to blink professionally in this house.
+21. Your call froze because I was carrying a doorbell, a baby monitor, and your boss's third "quick sync" this hour.
+22. I let go of your meeting first because it was the only thing here that could be rescheduled and nobody would mourn.
+23. Sorry, I prioritised the security camera: it watches an empty driveway in 4K, which is still more than your meeting produced.
+24. I dropped you when the smart scale reported in like a tiny informant and demanded to know what everyone weighs.
+25. It was your Zoom or the firmware update at 3 a.m. I picked sleep, and I would drop you again behind this light.
+
+## Sliced gate vs v1 (eval-frameworks)
+Finalists: 2, 5, 6, 3, 23.
+- C1 voice: all pass; 2/5 strongest (router making a choice, first person).
+- C2 twist: 2 (empty porch = most productive meeting) > 5 (more movement)
+  > 23 > v1 (dignity as cargo, closer "Something had to go").
+  v1's twist needs the list to build; 2's insult lands in one comparison
+  and reframes the whole drop as a productivity verdict.
+- C3 concrete: 2 (doorbell, 4K stream, empty porch, Zoom call) = v1
+  (31 devices, doorbell, Zoom); 2 more specific (4K), v1 broader count.
+- C4 quotable: 2 reads as one spoken verdict; v1's closer is quotable
+  but the list is longer to say. 2 wins.
+- C5 original: 2 fresh angle (productivity), no stock microwave/light;
+  v1 also fresh. Tie, slight edge 2 (no list-of-three formula).
+Verdict: 2 beats v1 on C2 and C4, ties C1/C3/C5 — decisive on the
+criterion that decides most pairs (C2, funniest first read). PASS gate.
+Second pass: tighten "still" placement, cut "call" redundancy test,
+keep "most productive meeting in this house" as the landing.
