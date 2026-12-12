@@ -1,31 +1,43 @@
 #!/usr/bin/env python3
-"""Make.fun entry: "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping".
+"""Make.fun entry v2: "The Funniest One-Line Excuse Your Wi-Fi Gave".
 
-First draft, in the router's own voice:
-
-    Sorry I dropped the connection during your meeting. I was
-    carrying 31 devices and one doorbell livestream at the same
-    time, and it was simply too much for me to handle.
-
-Second editing pass (copywriter 5-pass edit: structure, cuts, clarity,
-voice, power). The apology opener was throat-clearing, so it went; the
-router now opens mid-complaint, carrying its load like a porter. The
-list of three escalates — 31 devices (the concrete overload), a
-doorbell livestream of an empty porch (bandwidth spent filming
-nobody), and finally "your dignity on that Zoom call", the one item
-that was never the router's to carry. "Simply too much for me to
-handle" was cut 25%+ down to the spoken closer "Something had to
-go." Final line, 124 characters:
+v1 ranked 39/3213 in round 1, then dropped to 192/4810 in round 2:
 
     I was carrying 31 devices, a doorbell livestream of an empty
     porch, and your dignity on that Zoom call. Something had to go.
 
+Its list-of-three builds slowly and the closer explains the drop
+instead of landing a verdict. For v2 I drafted 25 fresh candidates
+(copywriter: winners hide in 15-25, clarity over cleverness) and
+gated the finalists against v1 sliced by the judge's criteria in
+order (eval-frameworks): router voice, funniest first read with a
+sharp twist, concrete router detail, quotable spoken line, original.
+
+First draft of the winner:
+
+    I chose the doorbell over your Zoom call: its 4K stream of an
+    empty porch was still the most productive meeting in this house.
+
+The twist reframes the drop as a productivity verdict — the router
+did not fail, it prioritised, and an empty porch out-produced the
+meeting. That lands on first read where v1 needed its whole list.
+
+Second editing pass (copywriter 5-pass edit: structure, cuts,
+clarity, voice, power). "Zoom call" lost "call" — Zoom already says
+it, and the shorter setup reaches the colon faster. "Still" stayed:
+it is the insult, implying the porch won even on a slow day. Read
+aloud, the line is one spoken verdict with the landing last:
+"the most productive meeting in this house." Final line, 121 chars:
+
+    I chose the doorbell over your Zoom: its 4K stream of an empty
+    porch was still the most productive meeting in this house.
+
 Against the judge's criteria, in order: (1) the router itself gives
-the excuse for dropping, first person, one line; (2) the twist is
-dignity treated as network cargo, landing before the closer;
-(3) concrete router detail — device count, doorbell livestream;
-(4) it reads aloud as one spoken complaint with a quotable closer;
-(5) no microwave, blinking-light or weak-signal stock joke.
+the excuse, first person, one line; (2) the twist — an empty porch
+out-producing your meeting — lands on first read; (3) concrete
+router detail: doorbell, 4K stream, the Zoom it dropped; (4) one
+spoken sentence, quotable closer; (5) no microwave, blinking-light
+or weak-signal stock joke, and no list-of-three formula.
 """
 
 import sys
@@ -34,13 +46,12 @@ from pathlib import Path
 MAX_CHARS = 200
 OUTPUT_PATH = Path("/output/entry.txt")
 
-# The excuse in its three escalating loads: the device count, the
-# useless livestream, and the dignity that was never cargo.
-THE_LOAD = "I was carrying 31 devices, a doorbell livestream of an empty porch,"
-THE_TWIST = "and your dignity on that Zoom call."
-THE_CLOSER = "Something had to go."
+# The choice, the evidence, and the verdict the router delivers.
+THE_CHOICE = "I chose the doorbell over your Zoom:"
+THE_EVIDENCE = "its 4K stream of an empty porch was still"
+THE_VERDICT = "the most productive meeting in this house."
 
-ENTRY = f"{THE_LOAD} {THE_TWIST} {THE_CLOSER}"
+ENTRY = f"{THE_CHOICE} {THE_EVIDENCE} {THE_VERDICT}"
 
 
 def validate_entry(text: str) -> None:
