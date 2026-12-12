@@ -10,11 +10,10 @@ Gave for Dropping"
 
 ## The line
 
-> I was carrying 31 devices, a doorbell livestream of an empty porch, and your dignity on that Zoom call. Something had to go.
+> I chose the doorbell over your Zoom: its 4K stream of an empty porch was still the most productive meeting in this house.
 
-One line, 124 characters, in the router's own voice: an escalating
-load — device count, a livestream of nobody, and your dignity —
-ending in the only honest verdict a router can give.
+One line, 121 characters, in the router's own voice: the router did
+not fail, it prioritised — and an empty porch out-produced the meeting.
 
 ## How it works
 
